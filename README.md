@@ -8,7 +8,8 @@ e. Deployment: Seluruh layanan di-deploy menggunakan Docker
 f. 
 Aturan Pengembangan: - - 
 Tidak diperbolehkan adanya query database di sisi frontend 
-Frontend hanya berfungsi sebagai consumer API (mengakses data melalui endpoint yang disediakan backend) 
+Frontend hanya berfungsi sebagai consumer API (mengakses data melalui endpoint yang disediakan backend)
+
 2. Aplikasi kedua 
 a. Frontend: Menggunakan VB.NET (Desktop Application) 
 b. Backend: Menggunakan Spring Boot 
@@ -18,7 +19,8 @@ e. Dokumentasi API: Menggunakan Swagger
 f. 
 Aturan Pengembangan: - - 
 Tidak diperbolehkan adanya query database di sisi frontend 
-Frontend hanya berfungsi sebagai consumer API (mengakses data melalui endpoint backend) 
+Frontend hanya berfungsi sebagai consumer API (mengakses data melalui endpoint backend)
+
 3. Aplikasi ketiga 
 a. Frontend & Backend: Menggunakan VB6 (Desktop Application) 
 b. Database: PostgreSQL 
